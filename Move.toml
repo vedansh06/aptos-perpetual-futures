@@ -1,0 +1,17 @@
+[package]
+name = "perpetualfuturesexchange"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule = "0x816837b5efea67f2b9a621c5e83bf44451504be9d4fe6e29c40b9f3150dd9432"
+
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
+    
